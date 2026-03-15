@@ -7,7 +7,7 @@
 **Data oddania sprawozdania:** 15.03.2026 r. <br>
 
 ## 1. Cel ćwiczenia
-Celem ćwiczenia było praktyczne poznanie narzędzia MlFlow i jego podstawowych funkcji.
+Celem ćwiczenia było praktyczne poznanie narzędzia MLFlow i jego podstawowych funkcji.
 
 ## 2. Przebieg ćwiczenia
 
